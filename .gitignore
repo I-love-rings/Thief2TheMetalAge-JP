@@ -1,0 +1,6 @@
+build/
+work/
+dist/
+*.ttf
+__pycache__/
+text/src.json
